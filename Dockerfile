@@ -47,6 +47,14 @@ RUN pip --disable-pip-version-check install --no-deps -e .
 # Copy translation from other stage
 COPY --from=build /usr/src/app/taguette/l10n taguette/l10n
 
+# Set up user
+RUN mkdir -p /data && \
+    useradd -d /data -s /usr/sbin/nologin -u 998 appuser && \
+    chown appuser /data
+
+ENV PYTHONFAULTHANDLER=1
+
+USER 998
 VOLUME /data
 ENV HOME=/data
 EXPOSE 7465
