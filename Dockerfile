@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM python:3.10 AS build
+FROM --platform=$BUILDPLATFORM python:3.14 AS build
 
 # Install Poetry
 RUN curl -sSL https://install.python-poetry.org | python3 - && /root/.local/bin/poetry config virtualenvs.create false && \
@@ -21,7 +21,7 @@ RUN scripts/update_translations.sh
 RUN /root/.local/bin/poetry export -o requirements.txt --without=dev -E postgres
 
 
-FROM python:3.10
+FROM python:3.14
 
 ENV TINI_VERSION=v0.19.0
 ADD https://github.com/krallin/tini/releases/download/${TINI_VERSION}/tini /tini
