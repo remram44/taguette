@@ -1,6 +1,17 @@
 Changelog
 =========
 
+1.5.3 (2026-12-16)
+------------------
+
+Bugfixes:
+* Fix character set detection failing in some rare cases
+* Use LONGTEXT for document contents on MariaDB
+
+Enhancements:
+* Add option for 'starttls' for email
+* Add configurable list of file extensions to send to Calibre, instead of every file not handled another way
+
 1.5.2 (2025-12-08)
 ------------------
 
