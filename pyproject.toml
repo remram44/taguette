@@ -95,7 +95,6 @@ optional = true
 [tool.poetry.group.validation.dependencies]
 coverage = "*"
 flake8 = "*"
-readme_renderer = "*"
 
 [tool.poetry.group.selenium]
 optional = true
