@@ -9,7 +9,7 @@ authors = [
     "Remi Rampin <remi@rampin.org>",
 ]
 
-readme = "README.rst"
+readme = "README.md"
 
 repository = "https://gitlab.com/remram44/taguette"
 homepage = "https://www.taguette.org/"
@@ -36,7 +36,7 @@ include = [
     { path = "CHANGELOG.md", format = "sdist" },
     { path = "tests.py", format = "sdist" },
     { path = "CITATION.txt", format = "sdist" },
-    # automatically included: LICENSE.txt README.rst
+    # automatically included: LICENSE.txt README.md
 
     { path = "taguette/static/missing.png", format = ["sdist", "wheel"] },
     { path = "taguette/static/favicon.png", format = ["sdist", "wheel"] },
