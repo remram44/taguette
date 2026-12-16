@@ -512,7 +512,7 @@ async def to_html(body, content_type, filename, config):
         output = io.StringIO()
         subtitle_parser.render_html(parser.subtitles, output)
         return output.getvalue()
-    else:
+    elif ext in config['CALIBRE_EXTENSIONS']:
         # Convert file to HTML using Calibre
         tmp = tempfile.mkdtemp(prefix='taguette_calibre_')
         try:
@@ -529,6 +529,8 @@ async def to_html(body, content_type, filename, config):
             )
         finally:
             shutil.rmtree(tmp)
+    else:
+        raise ConversionError("Unsupported file type")
 
 
 async def to_html_chunks(body, content_type, filename, config):

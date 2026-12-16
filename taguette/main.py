@@ -165,6 +165,10 @@ DEFAULT_CONFIG = {
     'CONVERT_TO_HTML_TIMEOUT': 3 * 60,
     'OPF_OUT_SIZE_LIMIT': 5000000,  # 5 MB
     'HTML_OUT_SIZE_LIMIT': 2000000,  # 2 MB
+    'CALIBRE_EXTENSIONS': [
+        '.csv', '.docx', '.dotx', '.epub', '.md', '.ods', '.odt', '.pages',
+        '.pdf', '.rtf', '.tsv', '.txt', '.xls', '.xlsx',
+    ],
 }
 
 REQUIRED_CONFIG = [
